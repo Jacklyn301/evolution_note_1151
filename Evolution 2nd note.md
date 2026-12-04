@@ -1,0 +1,848 @@
+---
+title: Evolution 2nd note
+
+---
+
+# Evolution 2nd note
+## chapter 9
+### 生物種
+- 概念由Ernst Mayr 提出
+- 到底是 "能相互交配，並可以產生可孕下一代的個體"，還是 "自然狀況下可以自由繁殖下一代的個體"
+- 也就是說，如果非自然狀況下可以產生可孕下一代，那麼他還是生物種嗎? 🤔
+
+#### 通常可以分成...
+- **morphological**: 只要長的像的，就可以分為同一個物種
+- **ecological**: 佔有同樣生態位的群體，就是同一物種
+- **phylogenetic**: 在演化樹上為一個clade的，就是一個物種
+
+#### 定義生物種的問題
+- 要是兩個類群 (可以交配產生下一代的動物) 的群體，住很遠，這樣他們平常根本不會交配，他們還算是同種嗎?
+- 植物的雜交種可能也能活很好啊，甚至可以為偶數套數，因此產生下一代的配子，那植物會不會全部都是一個物種?
+- 只用無性生殖的生物怎麼辦?
+- 滅絕的生物怎麼辦??
+
+#### 型態上面區分的爭議
+- 要是發現趨同演化，怎麼辦? 例如... 大薊跟仙人掌? 💀
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/2_image_bank/main/convergent_evolution_in_a_cactus_and_a_euphorb_1118.png)
+
+#### 目前最常用的: phylogenetic
+- 他的唯一問題，就是分起來很麻煩啦 🙂
+
+#### introgression
+- 兩個不同物種雜交後，雜交後代再與其中一個親本物種反覆回交，最後讓另一物種的部分基因進入這個物種的 gene pool
+- 假設有兩個物種：
+  - Species A：AA
+  - Species B：BB
+    
+
+兩者發生 hybridization，產生子代
+
+$$AA \times BB \rightarrow AB$$ 
+
+- 如果這個 hybrid 具有 fertility，就可能再與 Species A 交配 (也就是所謂的 "回交")
+- 那第一代 backcross offspring 平均會有: 
+
+$$\frac{3}{4}A+\frac{1}{4}B$$
+
+- 接著繼續與 Species A 回交...
+
+$$\text{Backcross} \times A$$
+
+- 經過多代後，後代的 genome 大部分來自 Species A，但可能仍保留來自 Species B 的部分 DNA。**這就是 introgression**
+
+##### 例子在這裡~
+
+- 人類跟尼安德塔人
+- 現代人類的祖先曾與 Neanderthals 發生 hybridization
+- 部分現代非洲以外族群的基因組中，保留了來自 Neanderthals 的 DNA
+- 這些遺傳片段透過世代間的繁殖與 recombination，進入現代人類族群的 gene pool
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/2_image_bank/main/Human-ancestors-with-marked-projections-of-facial-and-dentognathic-appearances-compared.webp)
+
+### 生殖隔離
+- 分成兩種: 合子前跟合子後
+
+#### 合子前
+- 生態上的隔離，例如: 
+  - 空間或是生活區域不一
+  - 棲息偏好不一
+  - 習慣出現的時間不一
+  - 遷出的成本過高
+
+> [!Tip]
+> - Me: 你一直秀自己的腳是有什麼毛病? :3
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/2_image_bank/main/prezygotic_barrier_introduction_1204.png)
+
+- 交配的障礙
+  - 授粉者根本不一樣
+  - 求偶行為不一
+  - 機械上生殖器官無法相容 (例如果蠅的生殖結構可能有所不同)
+
+ ![image alt](https://raw.githubusercontent.com/Jacklyn301/3_image_bank/main/different_genital_structure_between_different_Drosophila_1204.png)
+ 
+#### 合子後
+- 子代偏好的生態系不符合母系生態系
+- 行為上面出現不一樣
+- 子代本身不孕
+- hybrid好幾代之後，fitness會越來越低
+
+#### 到底他所謂的生物種是甚麼?
+> - *Species are groups of actually or potentially interbreeding natural populations, which are reproductively isolated from other such groups...*
+> - 生物種是在自然的狀況下包含一群可以自由繁殖下一代的個體或族群們。不同物種之間因為生殖隔離，在自然的情況下不會相互繁殖
+> -- Ernst Mayr
+
+- 這一段才是Ernst Mayr想要表達的概念
+- 如果合子本身會因為各種原因無法形成，即使子代可孕或是健康，他們依然不是同一物種 🐱
+
+#### 袖蝶
+- 兩個袖蝶可以產生F1，不是因為他沒辦法產生合子，而是因為F1太容易被吃掉了o_o
+- 因此兩種袖蝶就是不同物種
+
+### DMI
+- Dobzhansky-Muller 不相容性
+- 兩個族群各自演化出來的基因變異，在自己的族群裡都沒問題，但當它們重新組合在同一個基因組中時，卻可能互相衝突。
+
+> [!Tip]
+> - 也就是：單獨看都正常，放在一起就出事 💀
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/3_image_bank/main/Dobzhansky-Muller_incompatibilities_(DMIs)_1204.png)
+
+#### 互換導致的 DMIs
+- 此圖說明的是是小型橈足類 (copepod)，圖中比較兩個不同族群的個體及其雜交後代。
+  - Red：Population A，母方族群。
+  - Blue：Population B，父方族群。
+- 紅色、藍色的長條：代表核染色體（nuclear chromosomes）。
+- 圓形：代表 mitochondrion，也就是粒線體
+
+#### 到多少代後出問題
+- $F_1$ hybrid：第一代雜交後代，存活率反而上升到約 0.60
+- 這很有趣，第一代並沒有立即出現 fitness decline
+- 可能的原因包括 **heterosis (雜種優勢)**，以及某些有害隱性變異被另一方的 allele 遮蔽。
+- $F_3$ hybrid：第三代雜交後代，存活率下降到約 0.44。
+
+> [!Tip]
+> - 為什麼 $F_1$ 活得好好的，到了 $F_3$ 卻開始出問題？
+
+- 隨著世代繁殖，recombination 會重新排列來自兩個族群的 alleles
+- 原本在各自族群中共同演化、彼此相容的基因組合，可能被拆散，形成新的 allele combinations
+- 其中某些組合可能產生 DMI，你可以看到 $F_3$ 底下呈現的染色體亂七八糟的嵌合在一起
+- 提升survival的方法，就是透過backcross (回交)，讓整體的嵌合體更偏向父系或是母系一點
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/3_image_bank/main/chromosomal_recombination_cause_DMIs_in_copepod_1204.png)
+
+#### 染色體重排導致的DMIs
+- 它展示的是西伯利亞的 common shrew (普通鼩鼱，Sorex araneus) 不同 chromosomal races 之間的 hybrid zone
+- 可以發現，圖中有兩個族群：
+  - Novosibirsk
+  - Tomsk
+- 左側與右側分別代表兩個族群的染色體排列。
+- 灰色圓點是 centromere，旁邊的字母代表不同染色體臂
+- 你會發現兩個族群的染色體組合不一樣。
+- 這類差異與 **Robertsonian translocation (羅伯遜易位)** 有關 (**兩個小的變成一個大的**)
+
+#### 配對悲劇
+- 正常情況下，兩條同源染色體配對形成 bivalent
+- 但當染色體發生融合或重排時，可能需要多條染色體一起配對，形成 **chain multivalent (鏈狀多價體)**
+- 這可能導致分離發生問題，配子不育
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/3_image_bank/main/Robertsonian_translocation_cause_chromosomal_chain_multivalent_in_Sorex_araneus_1204.png)
+
+#### 授粉者的影響
+- Pollinator preference (授粉者偏好) 會影響植物的 reproductive isolation
+- 蜜蜂和蜂鳥不會以完全相同的方式尋找花朵。
+  - 蜜蜂通常會被花朵的顏色、形狀、氣味以及可供降落的結構吸引
+  - 蜂鳥則能利用長喙與懸停飛行，從管狀花朵吸取花蜜
+- 所以兩種植物逐漸演化出不同的 floral traits，也就逐漸形成不同的授粉者偏好
+
+#### 所以如果hybrid
+- Hybrid 的花朵可能不再符合任何一種授粉者的最佳偏好，例如...
+   - 花朵不夠開放，蜜蜂不容易有效授粉。
+   - 花朵又不夠細長，蜂鳥也不一定偏好。
+- 這就可能降低 hybrid 的 pollination success
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/3_image_bank/main/two_types_of_monkeyflower_and_their_hybrid_1204.png)
+
+#### 數據說話
+- 五個選項代表不同 reproductive barriers 對兩個物種之間生殖隔離的貢獻程度
+- 數值越大，代表該 barrier 越重要
+- 可以發現，Elevation 和 Pollinator 兩項就占了絕大部分的隔離貢獻
+- 也就是說，這兩種植物主要不是因為 hybrid 生下來就死掉或不育才維持物種界線
+- 相反地，它們在受精之前就已經有很強的 reproductive barriers
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/3_image_bank/main/elevation_and_pollynator_is_the_main_reason_in_monkeyflower_for_reproductive_barrier_1204.png)
+
+### speciation 的產生原因
+#### 生態種化
+- Ecological speciation
+- Reproductive isolation 不一定是演化的直接目標
+- 它可以是族群適應不同環境時，意外產生的副作用
+
+#### sexual selection
+- 性擇不只可以造成物種形成，還可能在沒有明顯地理隔離的情況下，促進族群分化
+- 而且這屬於前合子隔離
+
+> [!Tip]
+> - 媽的就因為叫聲不一樣你們就要自己分自己是不是啦 😾
+
+- 非洲維多利亞湖（Lake Victoria）的慈鯛魚（cichlid fishes）是非常有名的研究案例
+- 某些物種的雄魚具有不同體色，而雌魚會依照體色選擇配偶
+- 研究發現，水下光環境會影響不同顏色的可見度...
+  - 某些環境下，紅色雄魚比較容易被辨識
+  - 另一些環境下，藍色雄魚比較容易被辨識
+- 當光環境改變，雌魚辨認與偏好雄魚的能力也可能改變。
+
+> [!Important]
+> - Sensory environment → Mate preference → Sexual selection → Reproductive isolation
+
+- 這種情況常與 Sensory drive (感官驅動) 的概念連結
+- 當環境影響動物如何接收訊號、辨識配偶時，擇偶偏好就可能隨環境分化
+
+#### 多倍體
+##### autopolyploidy
+- 意思是染色體組全部來自同一個物種
+- 假設某植物原本是 diploid...
+
+$$2n=2x$$
+
+- 它有兩套染色體...
+
+$$AA$$
+
+- 如果發生 chromosome nondisjunction（染色體不分離），產生未減數配子 (unreduced gamete)，原本應該是 $n=x$ ，卻變成 $2x$ 
+- 當兩個  $2x$ 配子結合，或者未減數配子與正常配子結合，就可能形成 polyploid offspring (4n)
+
+例如：
+
+$$AA \longrightarrow AAAA$$
+
+##### allopolyploidy
+- 這次不是同一個物種自己加倍，而是兩個不同物種先 hybridize，再發生 chromosome doubling
+- 假設...
+  - Species 1 = AA
+  - Species 2 = BB
+- 兩個物種交配後
+
+$$AA \times BB$$
+
+- 各自產生正常配子...
+
+$$A + B \rightarrow AB$$
+
+- 形成 hybrid：
+
+$$AB$$
+
+- 但是 A 和 B 是來自不同物種的染色體組，可能無法正常進行 homologous pairing
+- 因此 hybrid 可能具有很低的 fertility，但如果接著發生...
+
+$$AB \rightarrow AABB$$
+
+- 就有機會恢復正常的 meiosis
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/3_image_bank/main/polyploidy_in_Tragopogon_1204.png)
+
+#### peripatric speciation
+- 周邊物種形成，也就是一小群個體離開原本的大族群，在地理分布的邊緣建立新族群，最後逐漸形成新物種
+- 其中的機制包含創始者效應跟遺傳漂變等等
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/3_image_bank/main/kingfisher_land_to_New_Guinea_that_result_in_peripatric_speciation_1204.png)
+
+#### allopatric speciation
+- 一個族群被一分為二，因為 "地理隔離" 的關係
+- 地理隔離後，雙方的基因或是性狀差異開始變多 (divergence)
+- 一直到雙方出現生殖隔離後，種化完成
+
+#### sympatric speciation
+- 沒有地理隔離，在同一地理區域內形成 reproductive isolation
+- 至於是怎麼做到的，額，可能是多倍體，可能是性擇啥的
+
+#### parapatric speciation
+- 相鄰族群處於不同環境導致的種化
+- 但不像是allopatric一樣隔離地理，這可能是 "同一個地區的環境不一" 導致
+- 也就是說，理論上gene flow還是有可能發生，只是他就沒發生，反而divergence
+
+|類型|地理隔離|主要特色|
+|---|---|---|
+|Allopatric|有|Geographic barrier|
+|Peripatric|有|Small peripheral population|
+|Parapatric|沒有完全隔離|Adjacent populations, limited gene flow|
+|Sympatric|沒有|Reproductive isolation within same area|
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/3_image_bank/main/allopatric_parapatric_and_sympatric_speciation_1204.png)
+
+---
+
+## chapter 10
+### 前情提要
+- hermaphrodite: 雌雄同體，這包含動物 (例如渦蟲)、兩性花 (例如朱槿)
+- genochorism (雌雄異體)，主要描述動物，例如猿類
+- dioecious (雌雄異株)，例如蘇鐵
+
+> [!Tip]
+> - 雌雄同體至少可以確定子代的出現 (自花授粉、孤雌生殖)
+> - 雌雄異體雖然無法保證子代一定會有，但是你可以增加多形性 (polymorphism)
+
+- 對於長尾巧織雀，或是孔雀，他們的尾巴很長，這對雄性來說不利於個體生存，但是可以增加雌性對自己的興趣 (額，好像沒有道理?? 🙂)
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/3_image_bank/main/selection_caused_by_tail_length_competition_for_mates_1204.png)
+
+- 雄性尾羽變長，並沒有提高 survival，但可以提高 mating success
+- 一隻雄鳥可能不會因為尾巴比較長而活得更久，卻可能因為尾巴比較長而獲得更多交配機會
+
+> [!Note]
+> - 當然，提高mating不只是更吸引雌性，也可以是 "讓其他雄性難以接近雌性" (??)
+
+![image](https://raw.githubusercontent.com/Jacklyn301/2_image_bank/refs/heads/main/tail_length_increase_fitness_due_to_sexual_selection.jfif)
+
+#### sperm competition
+- 豆娘在交配過程中，雄性不只是把自己的 sperm 傳給雌性，還可能在交配過程中，先把雌性體內其他雄性的 sperm 移除
+- 豆娘有一種特殊的交配方式，稱為 tandem formation
+- 雄性會用腹部末端的附肢夾住雌性的頭部或前胸，形成圖上方的姿勢
+- 交配時，雌性會將腹部彎曲，接觸雄性第二性生殖器的位置
+- 某些物種的雄性會利用 penis 上的特殊結構: 
+    - 進入雌性的生殖道
+    - 移除或重新排列先前雄性留下的 sperm
+    - 再將自己的 sperm 傳入雌性體內。
+- 這種現象稱為 Sperm displacement
+
+![image](https://raw.githubusercontent.com/Jacklyn301/2_image_bank/main/damselfly_copulation_in_anatomy_1118.png)
+
+#### 殺嬰行為
+- Infanticid，在動物行為學中指的是個體殺死同種的幼年個體 (通常是尚未獨立的 offspring)
+- 以獅子為例，想像一個情境...
+   - 一群雌獅已經有了幼崽
+   - 一群新的雄獅擊敗原本的雄獅，取得 pride 的控制權
+   - 新雄獅殺死原本雄獅的幼崽
+   - 雌獅失去幼崽後，較早恢復繁殖能力
+   - 新雄獅因此有機會與雌獅交配，繁殖自己的後代
+
+#### Lactational amenorrhea
+- 在某些哺乳動物中，哺乳會抑制雌性的排卵或延遲恢復繁殖
+- 當幼崽死亡、哺乳停止後，雌性可能較早恢復繁殖能力
+- 因此，新進入族群的雄性可能透過殺死前任雄性的幼崽，增加自己繁殖後代的機會
+
+### 性擇的影響
+- 最直接的幫助，就是提高自己配子未來形成子代的機率
+
+#### 知覺偏見
+- perceptual biases
+- 一個基因影響多種不同性狀，假設 Gene X 同時影響...
+  - 動物辨認食物顏色的能力
+  - 動物對特定顏色的視覺偏好
+  - 雌性對雄性體色的偏好
+- 這時候就可能發生一件有趣的事情...
+- 假設某種魚生活在有橘色食物的環境，並且某些遺傳變異讓魚類**更容易辨認橘色食物**
+- 這些魚比較容易找到食物，因此自然選擇於是增加了相關遺傳變異的頻率
+- 但問題來了 ! 如果這些遺傳變異也會影響雌性的視覺偏好，那麼**雌性可能同時開始偏好具有橘色特徵的雄性**
+
+> [!Tip]
+> - 自然選擇原本是在改善 food detection
+> - 相關基因同時影響 mating preference
+> - 擇偶偏好因此隨著其他性狀的選擇而改變
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/3_image_bank/main/perceptual_biases--take_orange_color_in_male_guppy_for_example.png)
+
+#### 優良基因假說
+- 也被稱為 Good genes hypothesis
+- 途中兩個軸分別代表...
+   - X-axis: Redness of father，父親體色的紅色程度
+   - Y-axis: Offspring infected by tapeworm (%)，後代受到絛蟲感染的比例
+- 圖中有來自不同 pond 的觀察資料，黑色曲線表示整體趨勢
+
+> [!Note]
+> - 整體的傾向為 negative correlation
+> - 父親越紅，後代被 tapeworm 感染的比例越低
+
+- 雄性鮮豔的體色可能是一種 condition-dependent trait (依賴個體生理狀態的性狀)
+- 也就是說，表現出鮮豔體色可能需要一定的生理條件。例如可能是...
+  - 足夠的營養資源
+  - 正常的生理功能
+  - 良好的健康狀態
+  - 有能力維持色素相關的生理機制
+- 如果體色表現與健康狀態相關，雌性就可能利用這個外觀訊號選擇配偶
+- 雌性不一定能直接觀察雄性的 immune system，但可能透過外觀性狀取得相關資訊
+
+#### 蝙蝠俠原則 (?)
+- Bateman's principle，通常代表 **"在許多物種中，雄性的繁殖成功差異通常比雌性更大"**
+- 他在研究果蠅生活史時，發現...
+   - 雄性與越多雌性交配，通常能產生越多後代。
+   - 雌性與一隻雄性交配後，通常已經能獲得足夠的精子，額外交配不一定能大幅增加後代數量
+- 也就是說雄性的 reproductive success 對 mating opportunities 通常更敏感
+
+> [!Tip]
+> 想像下，男生跟女生，誰更容易 "一輩子" 沒有孩子? 🤔
+
+- 當然，不是所有的生物都符合 Bateman's principle
+   - 某些魚類由雄性負責育幼，雌性可能競爭雄性。
+   - Pipefish (海龍、海馬近親)中，雄性具有育幼囊，繁殖投資可能反轉
+   - 某些物種的雌性也會與多個雄性交配，且雌性繁殖成功的變異可能很大
+
+> [!Tip]
+> - 通常來說，生殖成功率在個體間差異越大，競爭越強，而蝙蝠俠認為，經典情況往往是...
+> 
+> $$V(RS_{\text{male}})>V(RS_{\text{female}})$$
+
+#### 性的決定方式
+- 決定性別的方式似乎可以分成三大類: 
+   - 性染色體 (XY or ZW)
+   - 環境影響 (例如溫度)
+   - 單倍或是雙倍體 (單倍為熊，雙倍為雌)
+- XY 為哺乳類常見的性決定方式 (除了鴨嘴獸?)
+- 果蠅也是 (WTF)
+- ZW 是多數鳥類，以及部分爬蟲類用的方式
+- 一些爬蟲類，例如鱷魚或是烏龜，受環境影響
+- 例如: 
+   - 較低溫度可能產生較多雄性
+   - 較高溫度可能產生較多雌性
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/3_image_bank/main/sex_determination_in_different_animals_1204.png)
+
+#### sex ratio
+- 這東西可以用Fisher's principle (費雪原則) 來解釋，該理論認為: 
+
+> [!Tip]
+> - 雄雌在群體的比例往往類似，也就是1:1
+
+- 假設一個族群有...
+  - 90 隻雄性
+  - 10 隻雌性
+- 這時候會發生什麼事? 
+- 由於雌性數量較少，每隻雌性平均可以獲得更多雄性的交配競爭與配偶選擇機會
+- 相反地，雄性數量很多，並不是每隻雄性都能成功交配。
+   - 雌性比較稀少，平均 reproductive value 較高
+   - 雄性比較常見，平均 reproductive value 較低
+- 這個時候 ! 如果某些親代遺傳上傾向產生雌性後代 (可能是特殊的mutation)，那麼這些親代可能獲得較高的繁殖回報
+- 於是，產生雌性的遺傳傾向就可能受到自然選擇而增加
+
+> [!Note]
+> - 反之，如果雄性過少，如果某些突變偏好雄性，就有更高的 fitness 
+> - 也就是說，自然選擇會傾向增加稀有性別的比例
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/3_image_bank/main/Fisher's_principle_affect_sex_ratio_1204.png)
+
+#### 為啥會有female bias? 
+- Local Mate Competition 可能是原因之一
+- 以無花果小蜂的 life cycle 為例...
+   - 雌性榕小蜂進入 fig (aka 無花果的隱頭花序)
+   - 雌蜂替花朵授粉，並在部分花中產卵
+   - 幼蟲在 fig 裡面發育。
+   - 雄性會在花中先羽化，並在 fig 內與其他雄性競爭 (家庭內鬥??)
+   - 雌性羽化後，與競爭成功的雄性交配
+   - 雌性帶著花粉離開，尋找下一個 fig
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/3_image_bank/main/overall_life_cycle_of_fig_wasp.png)
+
+> [!Tip]
+> - 發現了嗎? 只有雌性才會出花，雄性就是死在花裡
+> - 如果說雌性的比例比雄性多，競爭會變少，而子代數量會增加 (因為雌性變多)
+> - 如果foundress只有一隻，那何苦打的不相上下 💀
+
+### why sex, tho? 😏
+#### apomixis
+- 無融合生殖是植物在不經過正常減數分裂與受精的情況下，產生種子的生殖方式
+- aka: **植物可以不經過 sperm 和 egg 的融合，直接產生下一代**
+- 通常是來自於Maternal tissue/unreduced egg
+- 它們都是2n，這時還沒減數分裂，但是他也可以變成胚胎 (好扯)
+
+> [!Important]
+> ##### Sporophytic apomixis
+> - 也就是孢子體無融合生殖
+> - 通常是**胚珠周圍的體細胞 (對，不需要胚珠 !!)**
+> - 例如 nucellus 或 integument cells，直接發育成 embryo
+> - 所以同一顆種子裡可能出現多個 embryos。這種現象也被稱為 Polyembryony
+
+#### 為甚麼無性生殖還是存在
+- 一方面不需要必須找partner，同時也不易傳播疾病 (STD)
+- 同時，傳播子代速度也更快，很快就能occupy一個niche
+- 還有一個重點，就是保留基因: 
+   - 假設一株植物已經適應某個環境，具有很好的 genetic combination
+   - 如果透過正常有性生殖，Meiosis 會發生 recombination
+   - 同時，Offspring 會重新組合 parental alleles
+   - 後代的基因型會產生變異。
+- 但 apomixis 可以大幅保留母本的基因組合
+
+> [!Note]
+> - 當然代價就是...
+>    - genetic variation 通常較低
+>    - 不容易透過 recombination，產生新的 allele combinations
+>    - 面對環境改變時，可能缺少有利的遺傳變異
+
+### 那有性生殖有啥好處
+#### Red Queen hypothesis
+- 主打一個 "你跑我也要跑" 的概念
+- 紅皇后對艾莉絲說: 
+
+> [!Tip]
+> - It takes all the running you can do, to keep in the same place.
+> - 你必須不斷奔跑，才能維持在原地
+
+- 個體需要不斷演化，才能 "維持它原本的適應性"，因為，他們身上的寄生蟲也會演化!!
+- 假設某種昆蟲具有基因型 A，可以抵抗某種寄生蟲。一開始...
+   - Host A: 具有抗感染能力。
+   - Parasite: 還不太能感染 Host A
+- 所以 A 在族群中具有優勢
+- 但是，寄生蟲也會演化。經過幾代後，某些寄生蟲出現了能感染 Host A 的突變
+- 於是原本具有優勢的 Host A，突然變得容易受到感染。
+- 宿主如果要維持原本的適應度，必須演化新的 resistance
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/3_image_bank/main/the_law_and_order_arms_race_image_1204.png)
+
+#### Muller's ratchet
+> [!Tip] 
+> - 在有限大小的無性生殖族群中，有害突變可能逐漸累積，而且很難透過自然選擇恢復原本的狀態
+
+- 假設族群中的個體具有不同數量的有害突變...
+
+|Genotype class|有害突變數量|
+|---|---|
+|Class 0|0|
+|Class 1|1|
+|Class 2|2|
+|Class 3|3|
+
+- 其中 Class 0 是 Least-loaded class，也就是有害突變最少的族群
+- 自然選擇通常會 favor 有害突變較少的個體。所以 Class 0 通常具有較高 fitness
+- 但問題是... 如果這個族群很小，Class 0 的個體可能因為 genetic drift 而剛好全部死亡 (oops)
+- 如果該族群只會無性生殖，無性生殖主要是複製既有基因組
+- 新的突變大多不會剛好把已經累積的有害突變全部修復
+- 基因池裡面的突變就容易累積...
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/3_image_bank/main/simple_model_for_Muller%E2%80%99s_ratchet_theory_1204.png)
+
+#### Clonal interference
+- 想像一個無性生殖族群，現在出現兩個有益突變...
+  - Clone A: 具有 beneficial mutation A
+  - Clone B: 具有 beneficial mutation B
+- 而且兩個突變都能提高 fitness
+- 但是，它們出現在不同個體身上
+- 如果是無性生殖，就會變成 "有你沒有我，有我沒有你"，最後必死一個
+
+> [!Tip]
+> - Q: 幹嘛不A + B，好上加好?
+> - A: 那前提是你有互換啊 !! 💀
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/3_image_bank/main/model_of_clonal_interference_1204.png)
+
+#### Ruby-in-the-rubbish effect
+- 垃圾中的紅寶石效應 (?)
+- 假設某個個體剛好產生了一個有益突變 $A$ ，但是它的 genome 同時帶有兩個有害突變：
+
+$$A + d_1 + d_2$$
+
+- 其中: 
+  - $A$ : Beneficial mutation
+  - $d_1,d_2$ : Deleterious mutations
+- 雖然 A 能提高 fitness，但整體基因組可能因為 $d_1,d_2$ 而具有較低 fitness
+- 結果自然選擇可能連同有益突變 A 一起淘汰
+
+> [!Tip]
+> - A gene: X你他媽這些拖後腿的 🙂
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/3_image_bank/main/The_loss_of_beneficial_mutation_as_the_result_of_their_linkage_to_deleterious_mutation_1204.png)
+
+#### 結論... 🐱
+- 因此，以剛剛的紅皇后跟穆勒棘輪假說，如果我們要讓基因池有辦法更頻繁汰換基因，就需要有recombination
+
+---
+
+## chapter 12
+### 前情提要
+- 動物之間有所謂的四種關係，這些關係就是base on 適應度來看
+  - mutualistic (互利)
+  - altruistic (利他)
+  - selfish (自私)
+  - spiteful (互害)
+
+#### slime mold
+- 有些 slime mold 個體會犧牲自己的繁殖機會，讓其他個體成功繁殖
+- Dictyostelium discoideum 是一種 cellular slime mold（細胞性黏菌）
+- 平常食物充足時，它們是獨立生活的 amoebae（變形蟲），各自攝取細菌、分裂繁殖
+- 但當食物不足時，事情就變得很有趣：
+   - 大量 amoebae 開始聚集
+   - 形成一個多細胞樣的聚集體
+   - 聚集體形成 slug-like structure
+   - 最後形成 fruiting body
+
+> [!Note]
+> - 有些個體分化成 stalk cells，放棄直接產生孢子的機會，轉而幫助其他個體的 spores 成功散播
+
+#### 自私鬼突變
+- 正常個體（cooperator）：參與形成 stalk，犧牲自己的繁殖機會。
+- Cheater：較容易成為 spore producer，取得較高的直接繁殖利益。
+- 當兩者混合時，cheater 可以利用其他個體付出的成本，讓自己得到更多繁殖機會
+- 因此，在特定實驗條件下，cheater 的相對 fitness 較高，頻率就會逐代增加
+
+> [!Important]
+> ##### group selection
+> - but... Cheater 並不是自己能獨立完成所有事情
+> - 它需要其他個體提供 stalk，才能讓 fruiting body 成功形成並有效散播 spores
+> - 如果大家都變成 cheater，最後連 cheater 自己也失去繁殖利益
+
+#### Long-tailed manakins
+
+> [!Tip]
+> - **為什麼一隻雄鳥願意幫另一隻雄鳥求偶，卻不一定能自己得到交配機會？**
+
+- 這種鳥的雄鳥會進行非常特殊的合作求偶展示（cooperative courtship display）。
+- 通常由兩隻雄鳥組成合作搭檔：
+  - **Alpha male**：地位較高，通常是主要的交配者
+  - **Beta male**：協助 alpha male 完成求偶展示，但自己通常不會得到交配機會
+- Beta male 看起來很像在做白工，對吧？😂
+- 但是想像一下...
+  - 年輕雄鳥先以 beta male 的身分加入展示
+  - 它協助較高地位的 alpha male 求偶
+  - 隨著時間推移，原本的 beta male 可能逐漸取得更高的社會地位 (可能要十幾年)
+  - 最後成為 alpha male，得到自己的交配機會
+- 這種從低地位逐步取得高地位的過程，就是這個例子中 **leapfrogging** 的核心概念
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/2_image_bank/refs/heads/main/cooperative_courtship_of_Long-tailed_manakins_1204.jfif)
+
+#### 互惠
+- 假設 A 和 B 只會互動一次，而且之後不會再見面
+- A 有兩個選擇...
+   - Cooperate：付出成本 $c$ ，讓 B 得到利益 $b$
+   - Defect：不付出成本，自己保留資源
+- 如果 A 不會再遇到 B，也沒有其他間接利益，那麼 Defecting 的 A 不必付出成本，卻可能取得相同甚至更多利益
+- 因此，在這種情境下，selfish behaviour 可能比較有利
+- 但如果 A 和 B 會不斷遇見呢？這時候情況就不一樣了。
+
+> [!Note]
+> - 假設 A 今天幫助 B，B 下次也可能幫助 A
+> 這就是 **Reciprocal altruism** 的概念 🐱
+
+#### Game Theory
+- A 和 B 是兩個被逮捕的囚犯，各自有兩個選擇...
+  - **Confess**：背叛對方
+  - **Remain silent**：合作，不出賣對方
+
+| A 的選擇 | B 的選擇 | A 的刑期 | B 的刑期 |
+| --- | --- | --- | --- |
+| Confess | Confess | 5 年 | 5 年 |
+| Confess | Silent | 0 年 | 20 年 |
+| Silent | Confess | 20 年 | 0 年 |
+| Silent | Silent | 1 年 | 1 年 |
+
+> [!Tip]
+> - 請問你會confess還是silent?? 🤣🤣
+> - Ans: **兩個人最後都會選擇坦白**
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/2_image_bank/main/game_theory--take_prisoner's_dilemma_for_example_1204.png)
+
+### Kin selection
+> [!Tip]
+> - Q: 如果自然選擇偏好讓個體增加自己的繁殖成功率，那為什麼有些生物會幫助其他個體繁殖，甚至犧牲自己的繁殖機會？
+> - A: **自己的基因，不一定只能透過自己繁殖來傳遞** 😏
+
+- Kin selection 指的是自然選擇透過影響個體對親屬的行為，使得某些能增加親屬繁殖成功率的性狀受到選擇
+  - Ground squirrels 發出 alarm calls，警告附近親屬有掠食者
+  - Meerkats 擔任 sentinel，警戒掠食者
+  - Honeybee workers 幫助蜂后照顧幼蟲，而不是自己繁殖
+- 這些行為可能讓行為者付出代價，卻使親屬獲益
+- Hamilton 指出，可以透過幫助親屬繁殖，間接增加自己基因的傳遞...
+
+$$\boxed{\text{Inclusive fitness} =\text{Direct fitness}+\text{Indirect fitness}}$$
+
+- W. D. Hamilton 在 1964 年提出著名的 Hamilton's rule：
+
+$$\boxed{rb>c}$$
+
+
+
+| Symbol | Meaning |
+| --- | --- |
+| $r$ | Coefficient of relatedness，親緣係數 |
+| $b$ | Benefit to recipient，受益者得到的繁殖利益 |
+| $c$ | Cost to actor，行為者付出的繁殖成本 |
+
+如果 $rb>c$ ，那麼在簡化模型中，**這種 altruistic behaviour 就可能受到自然選擇支持**
+
+#### 親緣係數到底怎麼算
+- 在一般 diploid 生物中...
+
+| Relationship | Relatedness $r$ |
+| --- | --- |
+| Parent ↔ offspring | 0.5 |
+| Full siblings | 0.5 |
+| Half siblings | 0.25 |
+| Grandparent ↔ grandchild | 0.25 |
+| Uncle/aunt ↔ nephew/niece | 0.25 |
+| First cousins | 0.125 |
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/2_image_bank/main/coefficient_of_relationship_between_parents_and_offspring_1204.png)
+
+#### wild turkeys
+> [!Tip]
+> - **一隻繁殖地位較低的雄火雞（subordinate），為什麼願意幫助另一隻雄火雞（dominant）繁殖?** 🤔
+
+- 圖中比較兩種情況...
+  - **Dominant**：雄火雞有 subordinate 協助，fitness 約為 7
+  - **Solo**：雄火雞獨自活動，fitness 約為 0.9
+- 兩者的差距就是 subordinate 的協助帶來的繁殖利益
+
+$$B=7-0.9=6.1$$
+
+- 也就是說，subordinate 的協助讓 dominant 的 fitness 從約 0.9 提升至 7
+- 右邊的圖片顯示，兩隻雄火雞的 relatedness
+
+$$r=0.42$$
+
+- 代表兩者具有相當程度的親緣關係
+- Subordinate 幫助 dominant 增加繁殖成功率，因此 **dominant 產生的後代，也有一部分攜帶 subordinate 所共享的基因**
+- 這就是 **Indirect fitness**，根據 Hamilton's rule 的計算...
+
+$$rB=0.42\times 6.1\approx 2.6$$
+
+- 所以 subordinate 雖然沒有直接繁殖多少後代，卻**透過 dominant 的繁殖獲得約 2.6 的 indirect fitness**
+
+> [!Important]
+> - 細菌也可以互相合作，例如透過 siderophore 來吸收鐵離子時，**合作者會將siderophore釋放到環境中** 😏
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/2_image_bank/main/subordinate_wild_turkey_gain_indirect_fitness_from_helping_dominant_1204.png)
+
+### sexual conflict
+> [!Tip]
+> - **一種性狀如果能提高某一性別的 fitness，卻降低另一性別的 fitness，那麼兩性可能受到方向相反的選擇壓力**
+
+- *Cimex lectularius* ，屬於半翅目，牠們會躲在床墊縫隙、家具裂縫裡，夜間出來吸食人類或其他動物的血液
+- **Traumatic insemination**: 雄性床蝨不是透過雌性正常的生殖開口進行授精，而是用特化的生殖構造刺穿雌性腹部體壁，將精子注入體內
+- 這種方式會**造成雌性受傷**，可能增加感染風險，也會帶來生理成本
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/2_image_bank/main/Traumatic-Insemination-in-bed-bugs_1204.png)
+
+- 雌性床蝨演化出稱為 **Spermalege** 的特殊組織
+- 它位於腹部，可以承受創傷性授精造成的傷害，減少精子注入對身體的損害
+- antagonistic coevolution (拮抗性共同演化)
+  - 雄性演化出更有效的授精策略
+  - 雌性演化出降低傷害的防禦構造
+  - 雄性與雌性之間持續產生不同方向的選擇壓力
+
+#### Infanticide
+##### Non-offspring infanticide
+- 也就是 "殺別人家孩子"，獅子就是其中一個例子
+  - 新的雄獅接管一個獅群
+  - 殺死前任雄獅留下的幼獅
+  - 雌獅停止哺乳後，較早重新進入繁殖週期
+  - 新雄獅因此有機會繁殖自己的後代
+- 這可以受到 **Sexual selection** 支持，因為雄性透過消除競爭者的後代，增加自己在有限繁殖時間內留下後代的機會
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/2_image_bank/main/a-male-lion-killing-a-cub-ndutu-tanzania_1204.jpg)
+
+##### Filial infanticide
+- 也就是 "殺自己家孩子"
+- 可能的情境包括
+  - **Resource limitation**：食物不足
+  - **Poor offspring viability**：幼體存活機率很低
+  - **Parental condition**：親代自身狀況不佳
+  - **Reproductive adjustment**：在某些物種中，親代可能透過終止目前的繁殖投入，重新投入未來繁殖。
+- 這些行為可能與 **parental investment theory** 有關
+
+#### Siblicide
+- 也就是 "殺兄弟姊妹"
+- Boobies 屬於鰹鳥，一些物種的它們，**父母要生兩顆蛋**
+
+> [!Tip]
+> - 如果 B-chick 幾乎注定會被 A-chick 殺死，那為什麼親鳥還要產下第二顆蛋？
+
+- 其中一個經典解釋是**保險蛋假說**
+  - 第一顆蛋正常孵化，A-chick 健康成長
+  - 第二顆蛋孵化成 B-chick，最後被 A-chick 殺死
+  - 但如果第一顆蛋沒有孵化，或 A-chick 早期死亡，B-chick 就可能成為唯一存活的幼鳥
+- 所以第二顆蛋的功能有點像**繁殖上的備援方案**
+
+> [!Note]
+> - Nazca booby 的雙雛巢中，約 99.95% 在離巢前會減少到一隻幼鳥 😭
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/2_image_bank/main/image_of_nazca-booby_1204.jpg)
+
+#### Eusociality
+- **真社會性**，是指某些動物形成高度整合的社會群體，並具有三個經典特徵。
+  - **① Cooperative brood care**: 群體成員共同照顧幼體，不只照顧自己的 offspring
+  - **② Reproductive division of labor**: 部分個體負責繁殖，其他個體主要負責照顧群體
+  - **③ Overlapping generations**: 不同世代的成員同時生活在同一個群體中
+- 在典型的單次交配 haplodiploid 系統中: 
+
+| Relationship | Relatedness |
+| --- | --- |
+| Sister ↔ Sister | 0.75 |
+| Worker → Brother | 0.25 |
+| Worker → Daughter | 0.50 |
+
+- 因此，工蜂可能透過照顧姐妹，取得相當高的 indirect fitness
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/2_image_bank/main/altruism_Kin_selection_and_selfishness_in_honey_bee_1204.png)
+
+#### 分離偏差
+> [!Tip]
+> - **正常情況下應該 50:50，結果某個 allele 偷偷提高了自己的勝率** 💀
+
+- **Segregation distortion**: 在遺傳時，某個 allele 或 chromosome 被傳遞到下一代的機率，偏離了孟德爾遺傳預期的比例
+- 形成 gametes 時，正常情況下...
+  - 50% 帶有 allele A
+  - 50% 帶有 allele a
+    
+$$P(A)=P(a)=0.5$$
+
+- 假設 allele A 能讓自己更容易進入 gametes，或讓攜帶 a 的 gametes 比較容易失敗
+- 最後可能變成...
+
+$$P(A)=0.8,\quad P(a)=0.2$$
+
+##### ① Meiotic drive
+- 某些 genetic elements 能操縱 meiosis，使自己比預期更容易被傳遞。例如在雌性生物的 meiosis 中: 
+  - 一個卵細胞通常只保留一套染色體
+  - 其他染色體會進入 polar bodies
+  - 某些 selfish genetic elements 能偏向進入卵細胞，而不是極體
+- 結果就是它們獲得超過 50% 的傳遞機率 (哈哈哈哈 🙂)
+
+##### ② Gamete killing
+- 某些 allele 會造成不攜帶自己的 gametes 死亡或失去功能，例如...
+  - A allele 產生某種毒性因子
+  - 同時攜帶 A 的 gametes 具有抵抗能力
+  - 不攜帶 A 的 gametes 被破壞
+- 最後 A 就更容易傳遞給下一代
+
+##### ③ Chromosome drive
+- 某些染色體或染色體區域能利用特殊機制，提高自己的遺傳傳遞率。
+- 例如某些物種的 meiotic drive systems，會造成特定性染色體或染色體區域過度傳遞
+- 中心粒的DNA序列與其結合的蛋白質，會影響染色體向兩極移動的速度
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/2_image_bank/main/example_of_segregation_distortion_1204.png)
+
+#### transposon
+- **本身就是非常典型的 selfish genetic elements** (自私的哩 🙂)
+- Transposons 不一定能提高宿主的 fitness，但它們能夠在宿主的 genome 裡複製、移動，增加自己的拷貝數。它們的演化利益不一定與宿主一致
+- 這些傢伙占了身體一半以上的genome，可以說是非常寄生鬼了
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/2_image_bank/main/Alu_transposon_fluorescein_in_green_1204.png)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
