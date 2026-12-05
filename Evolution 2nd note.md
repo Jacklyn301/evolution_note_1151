@@ -817,6 +817,255 @@ $$P(A)=0.8,\quad P(a)=0.2$$
 
 ![image alt](https://raw.githubusercontent.com/Jacklyn301/2_image_bank/main/Alu_transposon_fluorescein_in_green_1204.png)
 
+---
+
+## chapter 13
+### 共演化
+- coevolution
+- 相互作用的物種之間，由於彼此的施加自然選擇壓力，發生了互惠的遺傳變化
+- 這相互作用的性質跟強度，可能因為基因型、環境條件、物種相互作用被第三方物種影響而異
+
+
+#### 攻防戰
+- 主角是 **松樹、紅松鼠 (Red squirrel) 和 Clark's nutcracker (克拉克星鴉)**
+  - **Red squirrel**: 紅松鼠會取食松果中的種子，是松樹重要的 seed predator
+  - **Clark's nutcracker**: 克拉克星鴉會取食松樹種子，種子可能因為糞便傳播萌發
+- 兩種動物與松樹的互動不完全相同
+  - 松鼠主要是種子掠食者
+  - Clark's nutcracker 既是種子消費者，也可能是種子散播者
+- **有沒有松鼠，球果長得不一樣**，有松鼠的地區，球果傾向更寬、更重、更厚的鱗片、較少的種子、較厚的種皮
+- 這些特徵可能讓松鼠更難取得種子，屬於可能的防禦性適應
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/3_image_bank/main/cone_variety_due_to_coevolution_with_presence_of_squirrel_and_nutcracker_1205.png)
+
+#### 過程
+- 可以分成三種: 
+  - **specific coevolution**: 物種跟物種之間，trait 之間的變化會呈現平行移動
+  - **diffuse coevolution**: 好幾個物種再一起，三種以上，它們之間的關係並未獨立
+  - **escape-and-radiate coevolution**: 物種間因為獵物而產生防禦機制，但是這種防禦機制長像有所不同，導致輻射演化，不同物種的子代往不同方向發展
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/3_image_bank/main/different_types_of_coevolution_1205.png)
+
+### 獵物跟獵人
+- 也就是所謂的enemies and victum，可以分成: 
+  - **predator and prey**: 例如蜘蛛跟蒼蠅
+  - **parasite and host**: 例如彩釉吸蟲跟蝸牛
+  - **gerbivore and plants**: 例如蝗蟲跟玉米
+- 這個關係通常較不穩定，因為敵人可能把受害者吃死了，自己也會滅絕
+- 這種關係只有在兩邊呈現穩定的動態平衡時，才可存在
+- 大部分的 "獵物跟獵人" 都會經歷共演化
+
+#### 演化關係
+- 可以用上次提到的 "紅皇后假說" 去形容
+- 每個物種都要跑，才可以停留在原地
+- 也就是要不斷演化，才可以 "生存"，這關係可以利用升級 (也就是軍備競賽)，或是擺盪 (oscillation)
+
+#### 象鼻蟲跟日本山茶
+- 植物的防禦方式
+  - **Pericarp**：果皮，也就是果實外層的組織
+  - Pericarp 越厚，昆蟲越難穿透果實並取得內部資源
+- 象鼻蟲的適應方式
+  - **Rostrum**：象鼻蟲延長的口器，像一支鑽孔工具。
+  - Rostrum 越長，理論上越能穿透較厚的果皮。
+- 所以雙方有不同的選擇壓力...
+
+| Plant | Weevil |
+| --- | --- |
+| 增加 pericarp thickness | 增加 rostrum length |
+| 防止昆蟲取食或產卵 | 穿透植物組織 |
+| Defense | Counter-adaptation |
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/3_image_bank/main/rostrum_length_compares_to_pericarp_thickness.png)
+
+#### 蠑螈跟帶蛇
+- 獵物進化出防禦機制，這有時會讓獵人也同樣危險
+- 例如，蠑螈可能帶有河豚毒素 (tetrodotoxin)，如果是蛇的話，可能因此而中毒
+- 因此，蛇也在共演化途中，進化出了對河豚毒素產生抗性
+- 有些族群中，一些蛇類對河豚毒素的抗性，甚至更高
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/3_image_bank/main/coevolution_between_newts_and_snakes_1205.png)
+
+#### oscillations
+> [!Tip]
+> - **兩個物種的性狀或族群頻率，隨著彼此施加的選擇壓力而反覆上升、下降** 🐱
+
+- **brood parasitism**: 
+  - 雌性杜鵑將自己的蛋產在其他鳥類的巢中
+  - 宿主鳥 (host) 負責孵蛋
+  - 杜鵑幼鳥孵化後，有些種類會把宿主的蛋或幼鳥推出巢外
+  - 宿主父母便把資源集中用來餵養杜鵑幼鳥
+- 杜鵑不用自己築巢、孵蛋或餵養幼鳥，直接把育幼工作外包了 🙂
+
+> [!Note]
+> - 因此，需要演化出與宿主鳥蛋外觀相似的 eggs，降低被辨識的機率
+> - 你長怎樣，我就長怎樣，所以你變大，我也會偏向變大為演化方向
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/3_image_bank/main/the_size_of_eggs_between_different_species_of_cuckoo_and_its_hosts_1205.png)
+
+### 擬態
+- Mimicry，屬於一種趨同演化，會相互模仿各自的樣子
+
+#### Batesian mimicry
+- **一個無害或可食用的物種，模仿一個具有防禦能力的物種**，角色包含....
+  - Model：具有防禦能力的物種
+  - Mimic：模仿 model 的物種
+  - Predator：掠食者
+- 例如...
+  - Model：具有毒性或難吃的蝴蝶
+  - Mimic：無毒、可食用，但外觀相似的蝴蝶
+  - Predator：曾經學會避開這種警戒色的鳥類
+- 掠食者看到 mimic，以為牠是有毒的 model，因此不攻擊
+
+#### Müllerian mimicry
+- **兩種或多種本身具有防禦能力的物種，演化出相似的警戒外觀。**
+- 例如不同種類的 Heliconius butterflies。假設...
+  - Species A 有毒或難吃
+  - Species B 也有毒或難吃
+  - 兩者具有相似的 wing pattern
+- 掠食者只需要學習一次，就能辨識多個具有防禦能力的物種
+- 這對雙方都有好處
+
+| 選項 | Batesian | Müllerian |
+| --- | --- | --- |
+| Model | 有防禦能力 | 有防禦能力 |
+| Mimic | 通常無防禦能力 | 也有防禦能力 |
+| 誰受益？ | Mimic 主要獲益 | 多個物種共同獲益 |
+| 核心機制 | 欺騙掠食者 | 共同強化警戒訊號 |
+
+### 害蟲跟寄生者
+#### Plants & herbivores
+> [!Tip]
+> - **植物增加化學防禦，是否真的能降低 herbivory? 代價又是什麼?**
+
+- Milkweed (馬利筋屬植物)，而昆蟲是取食它的幼蟲，圖中列出兩種化學物質：
+  - **Bergapten**
+  - **Sphondin**
+- 它們屬於 furanocoumarins (呋喃香豆素)，是一類植物次級代謝物
+- 這類化合物可能具有防禦功能，例如干擾植食性昆蟲的生理功能
+- 另外，圖中的植物還有一個很重要的防禦系統: **Latex**
+  - 當昆蟲咬傷植物組織時，乳汁可能流出，黏住昆蟲的口器、阻礙昆蟲取食、或是攜帶具有生物活性的化學物質
+  - 植物的防禦不只有 chemical compounds，也包含物理性與機械性的防禦效果
+
+$$\text{Latex production}\uparrow \quad \Rightarrow \quad \text{Herbivore abundance}\downarrow$$
+
+- 這表示乳汁產量較高的植物，其植食性動物豐度通常較低
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/3_image_bank/main/coevolution_between_milkweed_and_herbivores_1205.png)
+
+#### 寄生
+- 研究者利用沉積物中的不同年代樣本，試圖重建過去、現在與未來的宿主－寄生者互動
+- Decaestecker 等人在 2007 年[發表於 Nature 的論文](https://www.nature.com/articles/nature06291)
+- 研究者真的從湖底沉積物中取回過去的宿主和寄生者，讓它們在實驗室重新相遇！
+- 研究者從池塘取出 sediment cores，沉積物會隨時間逐層堆積：
+  - 深層 sediment：比較古老
+  - 淺層 sediment：比較近期
+- Daphnia 會產生能夠休眠的卵，而寄生者也能留下休眠的感染階段，所以研究者可以...
+  - 從不同年代的沉積層取出 Daphnia 的休眠卵
+  - 讓卵孵化，取得不同年代的 Daphnia clones
+  - 從不同年代的沉積層取得 *Pasteuria* isolates
+  - 在實驗室讓不同年代的宿主與寄生者互相感染
+
+> [!Important]
+> - 實驗表示寄生者對當代宿主具有較高的感染能力
+> - 為什麼？因為寄生者可能逐漸適應當時常見的宿主 genotype 😏
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/3_image_bank/main/parasite-host_interaction_between_Daphnia_and_Pasteuria_1205.png)
+
+
+### Mutualism
+- 一種對其一物種，或是兩個物種都有好處的關係
+- 例如，絲蘭蛾，在絲蘭 (Yuccas) 身上下蛋，而絲蘭透過蛾幫忙授粉
+
+#### Moegistorhynchus longirostris
+- 屬於 Nemestrinidae（長吻蠅科）。而牠互動的植物是南非的鳶尾科植物 *Lapeirousia anceps*
+- 這是一個非常經典的植物與授粉者共同演化案例，甚至被稱為 **Darwin's race（達爾文競賽）**
+- **Proboscis（吻部）可以非常長，達到數十毫米**，牠利用這個構造深入花朵，吸取藏在花筒底部的 nectar
+- 而植物也有自己的特殊構造：**Floral tube（花筒）非常長**
+- 這兩個物種的形態剛好形成一場演化上的競爭
+
+> [!Tip]
+> - 如果昆蟲的吻部比花筒還長，就可能發生另一件事.... 牠能夠直接吸取 nectar，卻不一定會充分接觸花朵的生殖構造 🤣
+
+- 圖中呈現正相關：
+
+$$\text{Proboscis length}\uparrow \Rightarrow \text{Nectar consumption}\uparrow$$
+
+- 吻部越長的長吻蠅，平均能取得更多 nectar，**較長的 proboscis 可能受到正向的 directional selection**
+- 同時: 
+
+$$\text{Floral tube length}\uparrow \Rightarrow \text{Pollen deposition}\uparrow$$
+
+- 花筒越長的植物，平均得到的花粉沉積量越高，**較長的 floral tube 也可能受到正向的 directional selection**
+
+> [!Note]
+> - 最後: **一起變長~** 🙂
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/3_image_bank/main/Nemestrinidae_and_flower_Lapeirousia_anceps_1205.png)
+
+#### 種間競爭
+- **Interspecific competition** 指的是不同物種因為需要相同的 limiting resources，而使彼此的 fitness 受到負面影響
+
+> [!Note]
+> - 例如兩種鳥吃相同的種子、兩種植物爭奪陽光，或不同掠食者競爭相同獵物
+
+##### 競爭排除
+- 如果兩個物種長期使用完全相同的資源，而且生態需求高度重疊，其中一個物種可能**逐漸排除另一個**
+- 這就是 **Competitive Exclusion Principle (競爭排除原理)**，也稱 **Gause's principle**
+
+##### 各分東西
+- **Resource partitioning (資源分割)** 是競爭排除的另一種可能結果
+- 當兩個物種**開始使用不同資源，或在不同時間、空間活動**，就能降低 niche overlap
+
+#### 性狀置換
+- 當兩個物種在同一地區共存，而且競爭激烈時，自然選擇可能使牠們的性狀逐漸分化
+- 例如兩種鳥原本具有相似的 beak size...
+  - Species A 擅長取食小型種子
+  - Species B 擅長取食大型種子
+- 當兩者共存時，競爭可能促使牠們的喙大小進一步分化
+- 這種現象稱為 **Character displacement**
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/3_image_bank/main/character_displacement_in_beak_length_1205.png)
+
+#### 更多例子
+> [!Tip]
+> - 不同肉食動物的犬齒（canine teeth）大小差異，可能反映牠們平均捕食的獵物大小不同
+
+- 一般而言
+  - 較大的犬齒可能有助於處理較大型、較難制服的獵物
+  - 較小的犬齒可能適合捕捉和處理較小型的獵物
+- 因此，犬齒尺寸可以作為研究食性分化的形態學線索
+- 圖中比較三種鼬類...
+  - *Mustela nivalis*：Least weasel
+  - *Mustela erminea*：Stoat / Ermine
+  - *Mustela frenata*：Long-tailed weasel
+- 而且分別比較了 Alaska 和 Minnesota 的族群，在兩個地區，都能看到幾個趨勢...
+  - 同一物種中，雄性的 upper canine diameter 通常比雌性大
+  - 不同物種之間，犬齒尺寸也有差異
+  - Minnesota 的三種鼬類呈現較明顯的尺寸分化
+
+> [!Tip]
+> - 即使是同一地區的近緣物種，牠們的形態也可能有所分化
+
+##### 其他肉食動物的比較
+
+| Species | 中文名稱 |
+| --- | --- |
+| _Vormela peregusna_ | 大理石鼬 |
+| _Martes foina_ | 石貂  |
+| _Herpestes ichneumon_ | 埃及獴 |
+| _Meles meles_ | 歐洲獾 |
+| _Mellivora capensis_ | 蜜獾  |
+
+- 整體趨勢是不同物種具有不同的犬齒尺寸，而且雄性通常大於雌性
+- 例如蜜獾的犬齒尺寸明顯大於圖中其他物種
+- 這些差異可能反映牠們在獵物大小、捕食方式與生態角色上的差異
+
+> [!Note]
+> - **這跟 Interspecific competition 有什麼關係？**
+>   - 假設兩種肉食動物生活在同一個地區，牠們便能減少對相同獵物資源的競爭
+>   - 這稱為 **Resource partitioning** 😏
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/3_image_bank/main/comparison_of_canine_teeth_in_different_Mustela_and_other_carnivores_1205.png)
 
 
 
