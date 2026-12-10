@@ -1067,8 +1067,434 @@ $$\text{Floral tube length}\uparrow \Rightarrow \text{Pollen deposition}\uparrow
 
 ![image alt](https://raw.githubusercontent.com/Jacklyn301/3_image_bank/main/comparison_of_canine_teeth_in_different_Mustela_and_other_carnivores_1205.png)
 
+## chapter 14
+### Genome evolution
+- 這張圖是 **葉綠體基因組圖譜**，更精確地說，是一張環狀葉綠體 DNA 的基因組結構圖
+- 這張圖內圈標出了四個區域：
+  - **LSC**: 大型單拷貝區域。
+  - **SSC**: 小型單拷貝區域。
+  - **IRa and IRb**: 兩段方向相反、序列高度相似的重複區域。
+- 典型的葉綠體基因組具有：
+
+$$LSC + SSC + IRa + IRb$$
+
+- IR 區域會包含部分重複的基因，因此這些基因可能各有兩個拷貝。
+- 左下角的 legend 用顏色區分不同功能的基因。
+
+| Gene category | 主要功能 |
+| --- | --- |
+| Photosystem I | 光系統 I，例如 _psa_ genes |
+| Photosystem II | 光系統 II，例如 _psb_ genes |
+| Cytochrome b/f complex | 電子傳遞，例如 _pet_ genes |
+| ATP synthase | ATP 合成，例如 _atp_ genes |
+| NADH dehydrogenase | 電子傳遞相關，例如 _ndh_ genes |
+| Rubisco large subunit | 固碳，例如 _rbcL_ |
+| RNA polymerase | RNA transcription |
+| Ribosomal proteins | 蛋白質合成，例如 _rpl_、_rps_ |
+| tRNAs | 攜帶胺基酸的轉運 RNA |
+| rRNAs | 核糖體 RNA |
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/3_image_bank/main/Orobanche_chloroplast_DNA_1208.png)
+
+#### DNA sequence duplication
+##### Unequal crossing over
+- 正常的 crossing over 發生在 meiosis prophase I
+  - Homologous chromosomes 配對
+  - Non-sister chromatids 發生 DNA exchange
+  - 形成 recombinant chromosomes
+- 但如果兩條染色體的相似序列沒有正確對齊，就可能發生 **misalignment (錯位配對)**
+- 結果：
+  - 一條染色體發生 duplication
+  - 另一條染色體發生 deletion
+    
+![image alt](https://raw.githubusercontent.com/Jacklyn301/3_image_bank/main/unequal_crossing_over_1208.png)
+
+##### 複製滑移
+- 如果 DNA 中存在重複序列，例如：
+
+```text
+ATG ATG ATG ATG
+```
+
+- 複製過程中，template strand 和新合成的 strand 可能發生錯位
+- 如果 loop 位於新合成的 strand，後續複製可能造成重複單位增加
+- 同時，如果 loop 位於 template strand，則新 DNA 可能少複製一些重複單位，結果可能是：
+  - Repeat expansion
+  - Repeat contraction
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/3_image_bank/main/replication_slippage_1208.png)
+
+##### Retrotransposition
+- 是一種 **copy-and-paste mechanism**
+  - **1\. Original DNA sequence**: 基因組中原本存在的 DNA
+  - **2\. RNA intermediate**: 產生 RNA copy
+  - **3\. New DNA copy**: RNA 被反轉錄成 DNA
+  - **4\. New genomic insertion**: 新 DNA 插入基因組的新位置
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/3_image_bank/main/retrotransposition_model_1208.png)
+
+#### copy number variation
+- AMY1 編碼的蛋白質是 $\alpha$ -amylase，主要在口腔中分解澱粉（starch）。基本反應：
+
+$$\text{Starch} \xrightarrow{\alpha\text{-amylase}} \text{Smaller carbohydrates}$$
+
+- 因此，AMY1 的 copy number 可能影響唾液中 amylase 的表現量。一般而言：
+
+$$\text{AMY1 copy number}\uparrow \Rightarrow \text{Salivary amylase production}\uparrow$$
+
+- 圖中...
+  - 紅色：Low-starch population
+  - 藍色：High-starch population
+- X-axis 是 diploid gene copy number，也就是兩套染色體加起來的 AMY1 拷貝數
+
+| Population | 圖中的主要分布 |
+| --- | --- |
+| Biaka（低澱粉飲食） | 約 4–5 copies |
+| Japanese（高澱粉飲食） | 約 6–8 copies |
+
+- 而且日本族群有一些個體具有 10 個以上的 copies，最高到圖中的 15
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/3_image_bank/main/AMY1_amylase(digest_starch)_copy_number_variation_in_Japan_and_Biaka_1208.png)
+
+- **人類與黑猩猩之間的 DNA 差異，不只有單一核苷酸的替換，基因重複與基因拷貝數變化也可能造成大量的序列差異**
+- 假設祖先只有一份基因：
+
+```text
+Ancestor:
+Gene A
+```
+
+- 發生 duplication：
+
+```text
+Descendant:
+Gene A ─ Gene A'
+
+```
+
+- 接下來可能發生幾種演化結果：
+  - **1\. Nonfunctionalization**: 新拷貝累積有害突變，逐漸失去功能
+  - **2\. Subfunctionalization**: 兩個拷貝分別保留祖先基因的部分功能
+  - **3\. Neofunctionalization**: 新拷貝累積突變，演化出新的功能
+- 所以 gene duplication 不只是增加 DNA 數量，也可能提供新的演化素材
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/3_image_bank/main/gene_dupilcation_and_constriction_in_primate_and_rodent_1208.png)
+
+#### positive selection
+- **白臀葉猴，*Pygathrix nemaeus***
+- **RNASE1** 編碼的是 Ribonuclease 1，也就是一種能夠分解 RNA 的酵素。它催化的反應可以簡化為：
+
+$$\text{RNA} \xrightarrow{\text{RNase 1}} \text{RNA fragments}$$
+
+- RNA 被分解後，可以進一步釋放核苷酸等產物
+- 在一般哺乳動物中，RNASE1 主要與消化系統中的 RNA 分解有關
+- 原本的 RNASE1 不需要立刻改變原有功能，因為它仍然可以維持原本的生理角色。但是 RNASE1B 多了一個演化機會
+- 它可以累積 amino acid substitutions，逐漸改變蛋白質的性質
+- 這就可能走向 **Neofunctionalization (新功能化)**
+- 一般解讀：
+
+| dN/dS | 演化意義 |
+| --- | --- |
+| < 1 | Purifying selection |
+| \= 1 | Neutral evolution |
+| \> 1 | Positive selection |
+
+- 因此：
+
+$$d_N/d_S=4.03>1$$
+
+- 表示 RNASE1B 的非同義替換相對於同義替換的速率很高
+- 這支持 RNASE1B 曾經受到 **Positive selection**
+
+> [!Tip]
+> - RNASE1B 的 ribonucleolytic activity 在新的消化環境中得到改善
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/3_image_bank/main/RNASE1B_has_evolved_rapidly_under_positive_selection_1208.png)
 
 
+#### Jingwei gene
+> [!Tip]
+> - **Retrotransposition（反轉錄轉座）如何讓原本的基因產生新的拷貝，甚至演化出新的功能**
+
+- 主角是果蠅 (Drosophila)，涉及兩個基因：
+  - **Adh**：Alcohol dehydrogenase gene，編碼酒精脫氫酶。
+  - **Ymp**：Yellow emperor gene，原本就存在於果蠅基因組中的基因。
+- 原本的 Adh 是一個具有 exon 和 intron 的基因。
+  - 紫色區域：Adh 的 exons
+  - 淺色區域：introns
+  - 紅色區域：Adh 的新 stop codon 標示位置
+- 接著發生以下事件：
+  - 1\. Adh 被 transcription 成 RNA
+  - 2\. RNA 經過 splicing，移除 introns
+  - 3\. 成熟 RNA 被 reverse transcriptase 反轉錄成 DNA
+  - 4\. 新產生的 DNA copy 插入 Ymp gene 的 intron 3
+- 這就是 **Retrotransposition**
+- 原本的 Ymp gene 部分序列與 Adh-derived sequence 組合，形成新的基因：**jingwei (jgw)**。
+  - 前段：來自 Ymp 的 exon
+  - 中間：來自 Adh 的序列
+  - 後段：部分 Ymp exons 已經退化（degenerate）
+
+
+> [!Important]
+> - 注意一個重要細節：原始 Adh 基因仍然保留在原本的位置，新的 copy 則插入 Ymp。所以它是 copy-and-paste，而不是 cut-and-paste
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/3_image_bank/main/new_gene_in_Drosophila-jingwei_due_to_exon_shuffing_1208.png)
+
+#### 新基因形成的七種分子機制
+
+
+| 機制  | aka | 核心過程 | 代表案例 |
+| --- | --- | --- | --- |
+| **Exon shuffling** | 外顯子重組 | 不同基因的 exons 或 protein domains 經 ectopic recombination 重新組合，形成新的基因結構。 | _fucosyltransferase_、_jingwei_、_Tre2_ |
+| **Gene duplication** | 基因複製 | 原有基因被複製，兩份基因隨時間累積不同 mutations，可能產生新功能。 | CGB、Cid、_RNASE1B_ |
+| **Retroposition** | 反轉錄轉位 | 基因先轉錄成 RNA，再經 reverse transcription 形成 DNA copy，插入基因組的新位置。 | _PGAM3_、_Pgk2_、_PMCHL1_、_PMCHL2_、_Sphinx_ |
+| **Mobile element recruitment** | 移動元件招募 | Transposable element（TE）的序列被宿主基因利用，例如提供新的 exon 或 splice sites。 | _HLA-DR-1_、human _DAF_、lungerine mRNA、mNSC1 mRNA |
+| **Lateral gene transfer** | 側向基因轉移 | 基因在不同生物個體或物種之間，以非親代至子代的方式水平傳遞。 | Acetylneuraminate lyase、_E. coli mutU_、_mutS_ |
+| **Gene fusion / fission** | 基因融合／分裂 | 兩個相鄰基因融合成單一基因，或一個基因分裂成兩個基因。 | Fatty-acid synthesis enzymes、Kua-UEV、Sdic |
+| **De novo origination** | 全新起源 | 原本非編碼的 genomic region 演化出 coding region，形成新的蛋白質編碼基因。 | AFPGs、BC1RNA、BC200RNA |
+
+> [!Note]
+> - algal nuclear gene psbO 透過水平基因移轉跑到海蛞蝓身上 🐱
+
+### 演化命運
+> [!Tip]
+> - **Gene duplication 後，兩份基因拷貝可能走向哪些演化命運**
+
+- 三種保留方式的核心差異
+
+| 命運  | Copy A | Copy B | 最終結果 |
+| --- | --- | --- | --- |
+| Gene dosage | 原本功能 | 原本功能 | 增加產量 |
+| Subfunctionalization | 保留部分祖先功能 | 保留其他部分 | 功能分工 |
+| Neofunctionalization | 保留祖先功能 | 新功能 | 功能創新 |
+
+<iframe src="https://Jacklyn301.github.io/interaction_chart_with_AI/gene_duplication_interactive.html" width="100%" height="1250px"></iframe>
+
+#### Subfunctionalization
+
+- 最早的共同祖先基因可以追溯到 hemoglobin 和 myoglobin 的共同祖先，約 600–800 Mya。
+- 之後發生基因複製與分化
+  - 一支演化成 myoglobin。
+  - 另一支演化成 hemoglobin 的祖先。
+- 接著 hemoglobin 祖先又進一步 duplication，形成：
+  - $\alpha$ -globin subfamily
+  - $\beta$ -globin subfamily
+
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/image_bank/main/evolutionay_phylogeny_tree_of_hemoglobin_and_myoglobin_1015.png)
+
+#### Neofunctionlization
+> [!Tip]
+> - **原本負責肌肉收縮的離子通道基因，如何被演化成參與產生電訊號的基因？**
+
+- 大約 300 million years ago，硬骨魚類（teleost fish）發生了一次 whole-genome duplication。原本的祖先基因：
+
+$$Scn4a$$
+
+- 複製後形成兩個 paralogs：
+  - **Scn4aa**
+  - **Scn4ab**
+- 兩者原本都編碼 voltage-gated $Na^+$ channel，參與骨骼肌細胞的 action potential
+- 後來Scn4aa 在部分魚類的 skeletal muscle 中逐漸 downregulation，相較之下，Scn4ab 保留較高的表現量
+- 電魚的 electric organ（電器官）是由肌肉組織演化而來的。
+- 這些特化細胞稱為 **electrocytes (電細胞)**，能夠產生電位變化，進而形成 electric organ discharge，在這個過程中：
+  - Scn4ab 繼續負責骨骼肌的 $Na^+$ channel 功能
+  - Scn4aa 被重新招募（co-opted）到 electric organ 表現
+  - Scn4aa 在新的組織環境中參與電訊號的產生
+- 因此，Scn4aa 獲得了新的表現位置與生理角色
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/3_image_bank/main/neofunctionlization_of_Scn4aa_gene_1208.png)
+
+#### pseudogene
+> [!Tip]
+> - **Pseudogene = a DNA sequence resembling a functional gene but having lost its original protein-coding function.**
+
+##### 複製型
+- 形成過程：
+  - 1\. 原本的 functional gene 發生 gene duplication
+  - 2\. 產生兩個 gene copies
+  - 3\. 其中一個 copy 累積 loss-of-function mutations
+  - 4\. 最後失去原本的功能，成為 pseudogene。
+- 這種 pseudogene 通常保留原基因的 exon、intron 結構。
+
+$$ Gene_A \rightarrow Gene_A + Gene_B$$
+
+$$Gene_B \xrightarrow{\text{disabling mutations}} \Psi Gene_B$$
+
+##### 加工型
+- 過程：
+  - 1\. 原始 DNA gene 被 transcription
+  - 2\. 產生 pre-mRNA
+  - 3\. Splicing 移除 introns，形成 mature mRNA
+  - 4\. Reverse transcriptase 將 mRNA 反轉錄成 cDNA
+  - 5\. cDNA 被重新插入 genome (retrotransposition)
+    
+
+$$DNA \rightarrow mRNA \rightarrow cDNA \rightarrow \Psi DNA $$
+
+##### 單一型
+- 它不是 gene duplication 產生的
+- **原本唯一的一份 functional gene，直接累積突變而失去功能。**
+
+$$Gene_A \xrightarrow{\text{mutation}}\Psi Gene_A$$
+
+
+| 🙂 | Retrogene | Processed pseudogene |
+| --- | --- | --- |
+| 來源  | mRNA reverse transcription | mRNA reverse transcription |
+| Introns | 通常沒有 | 通常沒有 |
+| 是否有功能 | 有   | 失去原本的蛋白質編碼功能 |
+| 是否可能表現 | 可以  | 也可能轉錄成 RNA |
+
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/3_image_bank/main/the_different_type_of_pseudogene_1210.png)
+
+```mermaid
+flowchart LR
+    A[單一拷貝基因] --> B[基因複製事件]
+
+    B --> C[基因拷貝數變異]
+    B --> X[基因剔除]
+
+    C --> D[新功能化<br/>Neofunctionalization]
+    C --> E[次功能化<br/>Subfunctionalization]
+
+    D --> F[基因家族形成]
+    E --> F
+
+    C --> G[基因刪除]
+    C --> H[假基因形成<br/>Pseudogene]
+
+    classDef gene fill:#dceeff,stroke:#4285b4,color:#17324d
+    classDef outcome fill:#e4f2df,stroke:#669b55,color:#24451e
+    classDef loss fill:#f8e1e1,stroke:#c66,color:#633
+
+    class A,B,C gene
+    class D,E,F outcome
+    class G,H,X loss
+```
+
+### 只有一些codon才會選?
+> [!Tip]
+> - **既然 synonymous codons（同義密碼子）編碼的是同一個 amino acid，為什麼生物還要偏好某些 codons，而不是隨機使用...** 🤔
+
+- Mutation 並不是完全隨機地發生在所有 nucleotide substitution 上。
+  - **G → A**
+  - **C → T**
+- 這兩種 transition mutations 可能比較常見
+- 因此，長期累積下來，genome 的 nucleotide composition 會受到 mutation bias 影響，某些 codons 就會變得比較常見
+- 例如，假設某個物種的 genome 比較容易發生 G/C → A/T 的變化，那麼富含 A/T 的 synonymous codons 可能逐漸增加
+
+> [!Note]
+> - 這不一定是因為它們比較好，只是 mutation 本身存在偏差
+
+#### 或著是....
+- 細胞裡不同 tRNA 的 abundance（豐度）並不相同
+  - Codon A 對應的 tRNA 很充足。
+  - Codon B 對應的 tRNA 比較稀少。
+- 當 ribosome 進行 translation 時，tRNA 必須進入 ribosome，辨識 codon 並加入正確的 amino acid
+- 如果某個 codon 對應的 tRNA 比較充足，通常可以讓**翻譯更有效率**
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/3_image_bank/main/variation_on_codon_usage_bias_1210.jpg)
+
+#### odorant receptor
+- 研究比較了兩種生態型的埃及斑蚊：
+  - **Forest form**：偏好吸食非人類動物的血液（zoophilic）
+  - **Domestic form**：逐漸適應人類居住環境，偏好叮咬人類（anthropophilic）
+- 研究發現，這種 host preference 的演化與嗅覺受體基因 **Or4** 有密切關係
+- Or4 是一種 odorant receptor（氣味受體），能夠辨認人體氣味中的一種揮發性化合物：**Sulcatone**
+- 研究發現，不同 Or4 alleles 對 sulcatone 的敏感度不同：
+  - 有些 allele 對 sulcatone 高度敏感
+  - 有些 allele 的反應比較弱
+- 所以...
+
+> [!Note]
+> - 在人類偏好的 domestic mosquitoes 中，Or4 的 expression level 高
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/3_image_bank/main/mosquito_preference_for_humans_linked_to_an_odorant_receptor_1210.png)
+
+#### 一種魚類，兩種差別
+- 同一種魚類 *Gasterosteus aculeatus*，在不同環境中形成不同的 ecotypes：
+  - **Marine population**：生活在海水環境。
+  - **Freshwater population**：生活在淡水環境
+- 研究者挑選了 64 個具有強烈 marine–freshwater divergence 證據的基因區域
+
+```mermaid
+pie
+ title genomic basis of adaptive evolution
+   "Regulatory" : 26
+   "Coding" : 11
+   "Probably regulatory" : 27
+
+```
+
+
+| 選項 | 變異  | 區域  |
+| --- | --- | --- |
+| egulatory | 26  | 完全位於 non-coding regions |
+| Coding | 11  | 包含 protein-coding sequences，而且海水與淡水族群之間有一致的 nonsynonymous substitutions |
+| Probably regulatory | 27  | 同時包含 coding 和 non-coding sequences，但沒有發現一致的 marine–freshwater-specific amino acid substitutions |
+
+### 其他重點
+> [!Tip]
+> - 基因組越大，不代表它擁有越多的 protein-coding sequences。🧬
+
+- 在這張圖中: 
+  - **X-axis**：Genome size（Mb），整個基因組的大小
+  - **Y-axis**：Coding sequences（Mb），其中真正用於蛋白質編碼的 DNA 長度
+- 兩個軸都是 log scale（對數尺度）。圖中的每一個點代表一個生物或基因組
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/3_image_bank/main/genome_size_versus_coding_sequences_1210.png)
+
+- **C-value** 指的是 haploid genome 中的 DNA 含量
+- 原本我們可能會預期：
+
+$$\text{Genome size} \propto \text{Organismal complexity}$$
+
+- 但實際上並不成立。例如：
+  - 人類的 genome 約 3.2 Gb
+  - 某些兩棲類或植物的 genome 可以遠大於人
+  - 但這不代表它們的生物複雜度就高於人類
+
+> [!Important]
+> - 這就是傳統所稱的 **C-value paradox**
+
+
+#### Genetic parasites
+> [!Tip]
+> - AKA 寄生蟲 🙂
+> - **在過去約 200 million years 裡，不同轉座子家族分別在什麼時期大量複製、插入 genome？**
+
+
+| 類型  | 全名  | 特徵  |
+| --- | --- | --- |
+| Alu | Alu elements | SINE，非自主型 retrotransposon |
+| L1  | LINE-1 | LINE，自主型 retrotransposon |
+| L2  | LINE-2 | 古老的 LINE family |
+| MIR | Mammalian-wide Interspersed Repeats | 古老的 SINE family |
+| LTR | Long Terminal Repeat | Retrotransposon |
+| DNA | DNA transposons | 透過 DNA 中間形式移動 |
+
+- 假設某個 TE family 在 40 Mya 左右突然大量複製
+  - 1\. 原本存在的 TE 開始 retrotransposition
+  - 2\. 大量新 copies 插入 genome
+  - 3\. 這些 copies 留存在後代的 genome 中
+  - 4\. 經過演化，研究者仍然能從序列特徵推估它們的插入年代
+- 因此，某個時間點出現高峰，代表該時期有大量這類轉座子插入事件。
+
+> [!Note]
+> - 這稱為 **Transposable element activity burst**
+
+- Alu 是 primate genome 裡非常重要的 SINE
+- 它本身不能編碼 reverse transcriptase，因此屬於 non-autonomous retrotransposon
+- **它會利用 L1 提供的轉座機制，進行 retrotransposition**
+- 圖中 Alu 在約 40 Mya 附近出現明顯高峰，表示這個家族在該時期曾經有非常活躍的擴增。
+
+> [!Important]
+> #### 必記 !!!
+> - [ ]  **the modified viruses that evolved the ability to reproduce without leaving the cell !!** 😗😗
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/3_image_bank/main/TEs_are_parasites_that_work_at_the_molecular_level_1210.png)
 
 
 
